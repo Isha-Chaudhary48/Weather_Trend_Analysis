@@ -26,6 +26,23 @@ The analysis uses weather datasets containing the following columns:
 - `cloud_cover` – Cloud coverage percentage
 - `uv_index` – UV index
 - `day` – Day of the week
+- 
+## Tools & Libraries
+- Python
+- Pandas – for data manipulation
+- NumPy – for numerical operations
+- Seaborn & Matplotlib – for visualization
+- Jupyter Notebook – for coding and documentation
+- 
+## Data Cleaning / Preprocessing
+Data preprocessing steps included:
+Handling missing values
+Filtering by city/state for focused analysis
+Converting date column to datetime type
+Adding derived columns like month or year if needed
+
+## Conclusion
+This project demonstrates the process of analyzing weather trends using Python and visualization techniques. While the dataset may not perfectly reflect real-world conditions, it provides valuable practice in data preprocessing, EDA, and plotting. The workflow can be applied to real-world weather datasets for more accurate insights.”
 ## Installation
 1. Clone this repository:
 ```bash
